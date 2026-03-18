@@ -1,4 +1,5 @@
 //import http from "http";
+import "dotenv/config";
 import app from "./src/app.js";
 
 const PORT = 3000;
@@ -17,5 +18,5 @@ const server = http.createServer((req, res) => {
 */
 
 app.listen(PORT, () => {
-    console.log("servidor escutando!");
+    console.log("servidor escutando em: http://localhost:3000");
 });
